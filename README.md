@@ -1,25 +1,28 @@
-# Introducción al Diseño Lógico (UNLP) — Trabajos prácticos
+# Introducción al Diseño Lógico (FI-UNLP) — Implementaciones
 
-Repositorio con la implementación práctica (código y proyectos de Quartus) de trabajos de la materia **Introducción a los Sistemas Lógicos y Digitales / Introducción al Diseño Lógico** (FI-UNLP).
+Repositorio con implementaciones prácticas (código en C y proyectos en Quartus) realizadas para la materia **Introducción a los Sistemas Lógicos y Digitales / Introducción al Diseño Lógico** (FI-UNLP).
 
-> Nota: este repo contiene **implementación y simulaciones**. No incluye informe (PDF) salvo los enunciados.
+El objetivo de este repo es mostrar criterios de implementación: representación en **punto fijo**, diseño de **máquinas de estados**, y construcción/verificación de circuitos en **Quartus**.
 
-## Estructura
+## Contenido
 
-- `Entregable0/` — Programas en C (punto fijo)
-- `Entregable2/` — Proyecto en Quartus (MEF semáforos)
-- `Integrador/` — Proyecto integrador en Quartus
+- `Entregable0/` — Programas en C (punto fijo)  
+	Ver guía: `Entregable0/README.md`
+- `Entregable2/` — Proyecto en Quartus (MEF de semáforos)  
+	Ver guía: `Entregable2/README.md`
+- `Integrador/` — Proyecto integrador en Quartus (contador Up/Down 12-bit)  
+	Ver guía: `Integrador/README.md`
 
-## Cómo usar
+## Tecnologías
+
+- C (C11)
+- Intel Quartus (BDF/BSF + VHDL/Verilog auxiliares + waveforms `.vwf`)
+
+## Quick start
 
 ### Entregable 0 (C)
 
-Archivos principales:
-- `Grupo2f.c`: decimal → Q(7,8) en hex
-- `Grupo2g.c`: Q(7,8) en hex → decimal
-- `Grupo2h.c`: ingresa `m`, `b`, `x` y calcula `y = m*x + b` en punto fijo
-
-Compilación rápida (MinGW / GCC):
+Compilar (MinGW/GCC):
 
 ```bash
 gcc -std=c11 -Wall -Wextra -O2 Entregable0/Grupo2f.c -o Grupo2f
@@ -27,18 +30,20 @@ gcc -std=c11 -Wall -Wextra -O2 Entregable0/Grupo2g.c -o Grupo2g
 gcc -std=c11 -Wall -Wextra -O2 Entregable0/Grupo2h.c -o Grupo2h
 ```
 
-Restricción del enunciado: no usar `float`, `double` ni funciones de `math.h`.
+Notas:
+- Se evita el uso de `float`, `double` y funciones de `math.h`.
+- La salida decimal se obtiene a partir del valor en punto fijo (escala por potencias de 10).
 
 ### Entregable 2 (Quartus)
 
-Abrir el proyecto en Quartus desde:
+Abrir en Quartus:
 - `Entregable2/TE2_GRUPO02_Quartus/ProyectoEntregable2.qpf`
 
 ### Integrador (Quartus)
 
-Abrir el proyecto en Quartus desde:
+Abrir en Quartus:
 - `Integrador/QUARTUS_GRUPO02/Quartus/Integrador.qpf`
 
-## Enunciados / informe
+## Nota sobre enunciados/informes
 
-Por decisión, **no se incluyen PDFs** (enunciados o informes) para no publicar material de cátedra/soluciones. El foco del repo es mostrar la implementación (C y Quartus).
+Por decisión, este repo **no incluye PDFs** (enunciados o informes) para no publicar material de cátedra ni resoluciones completas. El foco es mostrar la implementación.
