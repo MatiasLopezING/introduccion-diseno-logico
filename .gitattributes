@@ -1,0 +1,24 @@
+# Normalize line endings
+* text=auto
+
+# C sources: keep LF in repo, convert to CRLF on Windows checkout if desired
+*.c text eol=lf
+*.h text eol=lf
+
+# HDL / Quartus text formats
+*.v text eol=lf
+*.vh text eol=lf
+*.vhd text eol=lf
+*.vhdl text eol=lf
+*.bdf text eol=lf
+*.bsf text eol=lf
+*.qsf text eol=lf
+*.qpf text eol=lf
+*.qip text eol=lf
+*.cmp text eol=lf
+*.inc text eol=lf
+*.vwf text eol=lf
+*.rpt text eol=lf
+
+# PDFs are binary
+*.pdf binary

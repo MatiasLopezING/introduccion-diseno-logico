@@ -1,0 +1,53 @@
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# --- C build artifacts ---
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.dll
+
+# --- Quartus / Intel FPGA (keep .qpf/.qsf/.bdf/.bsf/.vhd/.v/.vwf etc.) ---
+# Common generated outputs
+*/db/
+*/incremental_db/
+*/greybox_tmp/
+*/output_files/
+*/simulation/
+*/.qsys_edit/
+*/.qsys_edit.ses
+*/.qsys_edit2/
+
+# Reports/logs
+*.rpt
+*.summary
+*.smsg
+*.log
+*.bak
+
+# Netlist / intermediate / cache
+*.sof
+*.pof
+*.jdi
+*.pin
+*.cdf
+*.qws
+*.qdf
+*.qsf.user
+*.qpf.user
+
+# ModelSim/Questa generated
+vsim.wlf
+work/
+transcript
+
+# Windows shortcuts
+*.lnk
