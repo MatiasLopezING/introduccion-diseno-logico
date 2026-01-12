@@ -51,3 +51,7 @@ transcript
 
 # Windows shortcuts
 *.lnk
+
+# PDFs (do not publish statements/solutions)
+*.pdf
+*.PDF

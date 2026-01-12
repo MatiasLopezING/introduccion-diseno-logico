@@ -39,9 +39,6 @@ Abrir el proyecto en Quartus desde:
 Abrir el proyecto en Quartus desde:
 - `Integrador/QUARTUS_GRUPO02/Quartus/Integrador.qpf`
 
-## Enunciados
+## Enunciados / informe
 
-Los PDFs de enunciado están incluidos en:
-- `Entregable0/IDL2025_Pca0_TrabajoEntregable.pdf`
-- `Entregable2/IDL2025_Pca2_TrabajoEntregable.pdf`
-- `Integrador/TrabajoIntegrador.pdf`
+Por decisión, **no se incluyen PDFs** (enunciados o informes) para no publicar material de cátedra/soluciones. El foco del repo es mostrar la implementación (C y Quartus).
